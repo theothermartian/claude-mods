@@ -1,0 +1,5 @@
+{
+  "name": "prompt-spotlight",
+  "version": "0.4.1",
+  "description": "Draws your own messages as a bright full-width band and tables as cards, in the colours of your Ghostty theme."
+}
