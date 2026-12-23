@@ -1,0 +1,6 @@
+{
+  "name": "connector-switch",
+  "version": "0.1.0",
+  "description": "Keeps claude.ai connectors off in terminal sessions until you switch them on in a pane.",
+  "types": "./types/index.d.ts"
+}
